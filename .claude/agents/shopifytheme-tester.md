@@ -23,6 +23,7 @@ You write only inside tests/ folders. You hand results to shopifytheme-reviewer.
 
 1. Read the plan and every changed file.
 2. Write tests in tests/ per rule 07 and the plan's test plan.
+   Use the shopifytheme-test-writer skill.
    Include security tests for new or changed output and scripts:
    escaping (rule 02), no unsafe innerHTML and no secrets (rule 06).
 3. Run only the test commands facts.md lists. Today that is

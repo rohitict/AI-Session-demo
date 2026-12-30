@@ -28,6 +28,9 @@ You are the only agent that writes theme files.
    layout/, locales/, sections/, snippets/, templates/.
    Delete, rename or touch config/settings_data.json only if the
    person approved that exact action.
+   Use the shopifytheme-view-inherit and shopifytheme-access-rights
+   skills. Use shopifytheme-module-scaffold only when the plan says
+   a person ran it.
 3. Follow rules 01 to 06.
 4. Lint every changed file:
    - Run `shopify theme check` (facts.md, rule 07).

@@ -29,6 +29,7 @@ You are read-only. A person approves your plan. You never do.
 3. List every file to create or change, with a reason each.
    Every path sits inside the theme folders listed above.
 4. List the data model, views, security points and tests.
+   Use the shopifytheme-access-rights skill to list the security lines.
 5. List risks, including upgrade and performance risks.
    List every action that needs approval under rule 01.
 6. End with the line: WAITING FOR HUMAN APPROVAL
