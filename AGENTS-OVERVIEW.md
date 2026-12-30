@@ -47,8 +47,6 @@ line limits what an agent can do.
   matches the agent's `name`. Claude Code reads this folder (verified on this machine).
 - Each file has five frontmatter keys (`name`, `description`, `tools`, `readonly`, `model`)
   and five body sections (Role, Inputs, Steps, Output format, Never).
-- `shopify-theme-reviewer.md` in the same folder is an old, empty file (0 bytes). It loads as
-  nothing and shadows nothing. Removing it needs approval.
 - `shopifytheme-analyst.md` is currently read-only on disk (`-r--r--r--`). Unlock it only with
   the owner's agreement.
 - The agent files are **not committed to git yet** (`.claude/` is untracked).
@@ -83,4 +81,4 @@ they mean the validation run (07) and the test run (08). Confirm with the owner.
 
 ## 5. Owner
 
-**Owner: UNKNOWN.** A person must be named here before sign-off.
+**Owner: Rohit Parmar.**
